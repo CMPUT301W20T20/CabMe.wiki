@@ -19,7 +19,7 @@ Requires: User needs to be able to cancel a request and this must notify the dat
 - **US 01.05.01: As a rider, I want to be able to phone or email the driver who accepted a request.**
 Requires: User needs to fetch driver’s contact information and make a call or send an email.
 
-**- US 01.06.01: As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more.**
+- US 01.06.01: As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more.**
 Requires: A fare suggestion as well as be able to pay more- 2 ST
 
 **- US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment.**
