@@ -30,8 +30,11 @@ New requirements will be introduced for the final project part.
 ### Status
 | ID | Description |
 |---|---|
-| US 02.01.01 | As a rider or driver, I want to see the status of a request that I am involved in
-User profile |
+| US 02.01.01 | As a rider or driver, I want to see the status of a request that I am involved in |
+
+### User Profile 
+| ID | Description |
+|---|---|
 | US 03.01.01 | As a user, I want a profile with a unique username and my contact information. |
 | US 03.02.01 | As a user, I want to edit the contact information in my profile. |
 | US 03.03.01 | As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. |
