@@ -9,9 +9,10 @@
 
 ## Project Part 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W20T20/CabMe/projects/1)
-* [Glossary and Information Sources](https://github.com/CMPUT301W20T20/CabMe/wiki/Glossary-and-Information-Sources)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T20/CabMe/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T20/CabMe/wiki/Object-Oriented-Analysis)
+* [Glossary and Information Sources](https://github.com/CMPUT301W20T20/CabMe/wiki/Glossary-and-Information-Sources)
+
 ## Project Part 3 Deliverables
 
 ## Project Part 4 Deliverables
