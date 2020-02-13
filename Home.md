@@ -2,7 +2,7 @@
 * [Project Problem Description](https://github.com/CMPUT301W20T20/CabMe/wiki/Project-Problem-Description)
 
 ## Team Members
-|![](https://avatars0.githubusercontent.com/u/44587575?s=400&v=4) | ![](https://avatars0.githubusercontent.com/u/39612017?s=400&v=4)| ![](https://avatars3.githubusercontent.com/u/60675881?s=400&v=4)| ![](https://avatars2.githubusercontent.com/u/46757169?s=400&v=4)| ![](https://avatars1.githubusercontent.com/u/54999754?s=400&v=4)|![](https://avatars2.githubusercontent.com/u/32287738?s=400&v=4) |
+| <img src="https://avatars0.githubusercontent.com/u/44587575?s=400&v=4" width="200">  | <img src="https://avatars0.githubusercontent.com/u/39612017?s=400&v=4" width="200"> | <img src="https://avatars3.githubusercontent.com/u/60675881?s=400&v=4" width="200">| <img src="https://avatars2.githubusercontent.com/u/46757169?s=400&v=4" width="200">| <img src="https://avatars1.githubusercontent.com/u/54999754?s=400&v=4" width="200">|<img src="https://avatars2.githubusercontent.com/u/32287738?s=400&v=4" width="200"> |
 |---|---|---|---|---|---|
 | Akhi Patel  @akhipatel | Justine Zapansa @zapansa | Owen Johnson @Ojott | Ridwan Hasan @ridwan888 | Sridhar Patel @shrpate | Vanika Dhamija @vanikadhamija |
 | | | | | | |
