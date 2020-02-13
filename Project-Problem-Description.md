@@ -1,4 +1,4 @@
-<sub>[_As of February 13, 2020]_</sub>
+<sub>_[As of February 13, 2020]_</sub>
 
 ### Project Problem Description
 
