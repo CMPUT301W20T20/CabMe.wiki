@@ -4,6 +4,7 @@
 | | | | | | |
 |---|---|---|---|---|---|
 | Akhi Patel  @akhipatel | Justine Zapansa @zapansa | Owen Johnson @Ojott | Ridwan Hasan @ridwan888 | Sridhar Patel @shrpate | Vanika Dhamija @vanikadhamija |
+| | | | | | |
 
 ## Project Part 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W20T20/CabMe/projects/1)
