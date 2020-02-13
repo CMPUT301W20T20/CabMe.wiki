@@ -1,1 +1,15 @@
-Welcome to the CabMe wiki!
+# Welcome to the CabMe! Wiki
+
+## Team Members
+- Akhi Patel https://github.com/CMPUT301W20T20/CabMe/wiki/_new
+- Justine Zapansa
+- Owen Johnson
+- Ridwan Hasan
+- Sridhar Patel
+- Vanika Dhamija
+
+## Project Part 2 Deliverables
+* [https://github.com/CMPUT301W20T20/CabMe/wiki/Glossary-and-Information-Sources](Glossary and Information Sources)
+## Project Part 3 Deliverables
+
+## Project Part 4 Deliverables
