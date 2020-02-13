@@ -7,7 +7,7 @@
 We want a mobile application that allows drivers to search for open and recent ride requests, and for riders to post requests for rides. Riders will describe the start and end of their ride and their suggested payment. Drivers will browse for nearby requests and accept ride requests that they are willing to fulfil. We're going to use the new baloney currency QR-Bucks! It's like an IOU but in QR code form!
 ***
 ### Needs in (Partial) User Story Form
-User needs are expressed in the form of partial user stories: As a <role>, I want <goal>.  
+User needs are expressed in the form of partial user stories: As a < role >, I want < goal >.  
 
 These descriptions may change to correct omissions and clarify noticed issues.  
 New requirements will be introduced for the final project part.
