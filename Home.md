@@ -1,4 +1,4 @@
-# Welcome to the CabMe! Wiki
+# Welcome to the CabMe wiki!
 
 ## Team Members
 - Akhi Patel https://github.com/CMPUT301W20T20/CabMe/wiki/_new
