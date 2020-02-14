@@ -5,7 +5,7 @@ You can access the interactive PowerPoint [here](https://drive.google.com/file/d
 _Note: either download as Microsoft PowerPoint or open in Google Slides. This PowerPoint will be made more formal later on_
 
 
-
+![Untitled Diagram](https://user-images.githubusercontent.com/54999754/74575014-ab623f80-4f42-11ea-94be-f48698740015.png)
 
 
 
