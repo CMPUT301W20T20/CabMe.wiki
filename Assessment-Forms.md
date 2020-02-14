@@ -7,8 +7,7 @@ Each member must complete an assessment form to describe his or her individual c
 
 2. [Patricia Justine Zapansa](https://github.com/CMPUT301W20T20/CabMe/blob/master/doc/Part%202%20-%20Assessments/zapansa)
 
-3. Assessment Form (Vanika Dhamija):
-https://github.com/CMPUT301W20T20/CabMe/wiki/Vanika's-Assessment
+3. [Vanika Dhamija](https://github.com/CMPUT301W20T20/CabMe/blob/master/doc/Part%202%20-%20Assessments/vanika)
 
 4. Assessment Form(<NAME>):
 5. Assessment Form(<NAME>):
