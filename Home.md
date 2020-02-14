@@ -11,7 +11,7 @@
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T20/CabMe/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T20/CabMe/wiki/Object-Oriented-Analysis)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T20/CabMe/wiki/Glossary-and-Information-Sources)
-* [Assessment Forms] (https://github.com/CMPUT301W20T20/CabMe/wiki/Assessment-Forms)
+* [Assessment Forms](https://github.com/CMPUT301W20T20/CabMe/wiki/Assessment-Forms)
 
 ## Project Part 3 Deliverables
 
