@@ -11,8 +11,8 @@ Each member must complete an assessment form to describe his or her individual c
 
 4. [Owen Johnson](https://github.com/CMPUT301W20T20/CabMe/blob/master/doc/Part%202%20-%20Assessments/ojohnson)
 
-5. Assessment Form(<NAME>):
-6. Assessment Form(<NAME>):
+5. [Akhilesh Patel](https://github.com/CMPUT301W20T20/CabMe/blob/master/doc/Part%202%20-%20Assessments/ak2)
+6. [Shridhar Patel](https://github.com/CMPUT301W20T20/CabMe/blob/master/doc/Part%202%20-%20Assessments/spatel1)
 
 ### Part 3
 ### Part 4
