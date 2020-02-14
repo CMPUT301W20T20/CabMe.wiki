@@ -1,5 +1,7 @@
 ## Part 2
 
+You can access the interactive PowerPoint [here](https://drive.google.com/file/d/14bB7XAyGmCDFCTpFE9OYr-ck_bGC1DF6/view?usp=sharing).
+
 ## Part 3
 
 ## Part 4
