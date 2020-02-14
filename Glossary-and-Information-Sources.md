@@ -17,26 +17,27 @@ This page contains the special terminology we have used in domain of the CabMe! 
 ### Rides
 * **Ride:** The act of going from a pickup location to a dropoff location.<sup>[4](#ref4)</sup>
 * **Ride Completion:** A ride that reaches its dropoff location; a ride can be considered completed if it is within x metres of the vicinity of the dropoff location.
-* **Ride In Progress:** A ride that has not yet reached its drop off location. 
-* **Pickup Location:** A location specified by a rider whereby a driver will go to collect them for a ride. 
-* **Dropoff Location:** A location specified by a rider whereby a driver will transport them to. 
+* **Ride In Progress:** A ride that has not yet reached its dropoff location. 
+
+### Locations
+* **Geo Location:** A geographic location on the world that has been estimated by positioning technology.
+* **Pickup (Start) Location:** A location specified by a rider whereby a driver will go to collect them for a ride. 
+* **Dropoff (End) Location:** A location specified by a rider whereby a driver will transport them to. 
 * **Active Location:** The current location of a user. 
 * **Pinned Location:** A location marked with a pin icon on a map. Used to describe and locate the pickup and dropoff location of a rider. 
 
 ### Ride Requests
 * **Ride Request:** A rider seeking a driver to transport them from a pickup location to a dropoff location. 
 * **Ride Status:** The current state of a ride request.
-  * **Open:**
-  * **Offered:**
-  * **Pending:**
-  * **Accepted:**
-  * **Cancelled:**
-  * **Active:**
+  * **Offered:** The request status for a rider when they have set a request and the request status for a driver when they offer to drive
+  * **Accepted:** The request status for a rider and driver when a rider has accepted an offer from said driver
+  * **Cancelled:** The request status for a driver when a rider has cancelled the request the driver offered to complete
+  * **Pending Offers:** The request status for a rider when drivers have offered to complete their request
+
 
 ### Communication
 * **Phone App:** The users’ native phone application used to contact other users.
-* **Email App:**
-* **Text App:** The users’ native text application used to contact other users.
+* **Email App:** The users’ native email application used to contact other users.
 
 ### Rating
 * **Thumbs up:** A system of rating for a ride that indicates satisfaction or content for said ride. <sup>[5](#ref5)</sup>
@@ -46,23 +47,28 @@ This page contains the special terminology we have used in domain of the CabMe! 
 * **Suggested Fare Amount:** An estimate of a fare to offer to a driver; a suggested fare amount is based on existing data on the distance between the pickup and dropoff locations as well time of the day (rush hours/weekends/etc) of the ride request.
 * **Custom Fare Amount:** A fare amount specified by the rider that is higher than the suggested fare amount–it offered to the driver by the rider at the riders’ discretion. 
 * **Balance:** The amount of money in QR-Bucks held in a users’ account at any given time. 
+* **QR-Code:** A machine readable code used for payment and storing information about a users’ balance.<sup>[6](#ref6)</sup>
+* **QR-Bucks:** A currency attached to a  users’ QR-Code and used for payment. 
 
 ## Related & Competitive Apps 
 1. Uber [IOS](https://apps.apple.com/ca/app/uber/id368677368) | [Android](https://play.google.com/store/apps/details?id=com.ubercab&hl=en_CA)
 2. Lyft [IOS](https://apps.apple.com/ca/app/lyft/id529379082) | [Android](https://play.google.com/store/apps/details?id=me.lyft.android&hl=en_CA)
 
 ## References
-<a name="ref1">1</a>: Adapted from Cambridge Dictionary, https://dictionary.cambridge.org/dictionary/english/user. Accessed February 12, 2019.
+<a name="ref1">1</a>: Adapted from Cambridge Dictionary, https://dictionary.cambridge.org/dictionary/english/user. Accessed February 12, 2020.
 
-<a name="ref2">2</a>: Adapted from Dictonary.com, https://www.dictionary.com/browse/driver. Accessed February 12, 2019.
+<a name="ref2">2</a>: Adapted from Dictonary.com, https://www.dictionary.com/browse/driver. Accessed February 12, 2020.
 
-<a name="ref3">3</a>: Adapted from Dictonary.com, https://www.dictionary.com/browse/rider. Accessed February 12, 2019.
+<a name="ref3">3</a>: Adapted from Dictonary.com, https://www.dictionary.com/browse/rider. Accessed February 12, 2020.
 
 <a name="ref4">4</a>: Adapted from Merriam-Webster, 
-https://www.merriam-webster.com/dictionary/ride. Accessed February 12, 2019.
+https://www.merriam-webster.com/dictionary/ride. Accessed February 12, 2020.
 
 <a name="ref5">5</a>: Adapted from Oxford, 
-https://www.lexico.com/en/definition/thumb. Accessed February 12, 2019.
+https://www.lexico.com/en/definition/thumb. Accessed February 12, 2020.
+
+<a name="ref6">6</a>: Adapted from Oxford, 
+https://www.lexico.com/definition/qr_code. Accessed February 14, 2020.
 
 ## License
 MIT License
