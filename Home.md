@@ -15,4 +15,6 @@
 
 ## Project Part 3 Deliverables
 
+* [User Interface Mockups and Storyboard Sequences](https://projects.invisionapp.com/prototype/ck6wvkfu50000wo01xqjtp6x2/play)
+
 ## Project Part 4 Deliverables
