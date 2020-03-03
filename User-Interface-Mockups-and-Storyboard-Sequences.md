@@ -8,5 +8,7 @@ _Note: either download as Microsoft PowerPoint or open in Google Slides. This Po
 ![Untitled Diagram](https://user-images.githubusercontent.com/54999754/74575101-f714e900-4f42-11ea-8232-af20d32d2785.png)
 
 ## Part 3
+You can access the interactive InVision [here](https://projects.invisionapp.com/prototype/CabMe-ck6wvkfu50000wo01xqjtp6x2/play/3d88b45f)
+
 
 ## Part 4
