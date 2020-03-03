@@ -14,6 +14,6 @@
 * [Assessment Forms](https://github.com/CMPUT301W20T20/CabMe/wiki/Assessment-Forms#part-2)
 
 ## Project Part 3 Deliverables
-* [User Interface Mockups and Storyboard Sequences](https://projects.invisionapp.com/prototype/ck6wvkfu50000wo01xqjtp6x2/play)
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T20/CabMe/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
 ## Project Part 4 Deliverables
