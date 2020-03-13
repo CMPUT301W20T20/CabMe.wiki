@@ -14,6 +14,13 @@
 * [Assessment Forms](https://github.com/CMPUT301W20T20/CabMe/wiki/Assessment-Forms#part-2)
 
 ## Project Part 3 Deliverables
-* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W20T20/CabMe/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+* [Addressing Feedback] ()
+* [Code Base of Prototype] ()
+* [Java Docs]()
+* [Test Cases]()
+* [Object-Oriented Design]()
+* [Product Backlog]()
+* [User Interface Mockups & Storyboard Sequences](https://github.com/CMPUT301W20T20/CabMe/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+* [Spring Planning and Reviews]()
 
 ## Project Part 4 Deliverables
