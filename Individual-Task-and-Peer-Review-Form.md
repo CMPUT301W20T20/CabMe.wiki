@@ -1,0 +1,1 @@
+Each member must complete an assessment form to describe his or her individual contribution to the project for this stage, and to review the performance of the other members.
