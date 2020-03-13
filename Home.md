@@ -15,7 +15,7 @@
 
 ## Project Part 3 Deliverables
 * [Addressing Feedback](https://github.com/CMPUT301W20T20/CabMe/wiki/Addressing-Feedback)
-* [Code Base of Prototype](https://github.com/CMPUT301W20T20/CabMe/wiki/Code-Base-of-Prototype)
+* [Code Base of Prototype](https://github.com/CMPUT301W20T20/CabMe/tree/master/app/src/main)
 * [Code Documentation](https://github.com/CMPUT301W20T20/CabMe/wiki/Code-Documentation)
 * [Test Cases](https://github.com/CMPUT301W20T20/CabMe/wiki/Test-Cases)
 * [Object-Oriented Design](https://github.com/CMPUT301W20T20/CabMe/wiki/Object-Oriented-Analysis)
