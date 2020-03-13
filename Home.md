@@ -16,8 +16,8 @@
 ## Project Part 3 Deliverables
 * [Addressing Feedback](https://github.com/CMPUT301W20T20/CabMe/wiki/Addressing-Feedback)
 * [Code Base of Prototype](https://github.com/CMPUT301W20T20/CabMe/wiki/_new)
-* [Java Docs]()
-* [Test Cases]()
+* [Code Documentation](https://github.com/CMPUT301W20T20/CabMe/wiki/_new)
+* [Test Cases](https://github.com/CMPUT301W20T20/CabMe/wiki/Test-Cases)
 * [Object-Oriented Design]()
 * [Product Backlog]()
 * [User Interface Mockups & Storyboard Sequences](https://github.com/CMPUT301W20T20/CabMe/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
