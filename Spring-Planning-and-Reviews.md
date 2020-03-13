@@ -7,8 +7,10 @@ For part 3, we had a two 2-weeks sprints with following meetings:
 To save on meeting time, most meetings essentially included all parts of scrum together, namely, planning, scrum and retrospective.
 
 **Sprint 1: February 15, 2020 to February 28, 2020**
+
 Stories Planned:
 
 
 **Sprint 2: February 29, 2020 to March 13, 2020**
+
 Stories Planned:
