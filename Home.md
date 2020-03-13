@@ -14,6 +14,7 @@
 * [Assessment Forms](https://github.com/CMPUT301W20T20/CabMe/wiki/Assessment-Forms#part-2)
 
 ## Project Part 3 Deliverables
+* [Java Docs]()
 * [Addressing Feedback] ()
 * [Code Base of Prototype] ()
 * [Java Docs]()
