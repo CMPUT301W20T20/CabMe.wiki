@@ -1,4 +1,4 @@
-The feedback on Project Part 2 suggested the following:
-- Update UML with more details on functions in classes:
+Based on the feedback on Project Part 2, the following were done:
+- Updated UML with more details on functions in classes:
 
-- Make User Interface and Story Boarding more distinguishable for different users and for transitions:
+- Made User Interface and Story Boarding more distinguishable for different users and for transitions:
