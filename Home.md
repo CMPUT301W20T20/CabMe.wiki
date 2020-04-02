@@ -24,7 +24,7 @@
 * [Individual Task and Peer Review Form](https://github.com/CMPUT301W20T20/CabMe/wiki/Assessment-Forms)
 
 ## Project Part 4 Deliverables
-* [Addressing Feedback](https://github.com/CMPUT301W20T20/CabMe/wiki/Addressing-Feedback)
+* [Addressing Feedback](https://github.com/CMPUT301W20T20/CabMe/wiki/Addressing-Feedback-(From-Project-Part-3))
 * [Code Base of Prototype](https://github.com/CMPUT301W20T20/CabMe/tree/master/app/src/main)
 * [Code Documentation](https://github.com/CMPUT301W20T20/CabMe/wiki/Code-Documentation)
 * [Object-Oriented Design](https://github.com/CMPUT301W20T20/CabMe/wiki/Object-Oriented-Analysis)
