@@ -7,3 +7,5 @@ Todo: Add a view that handles completed requests/ request history as agreed upon
 To view on imgur: https://i.imgur.com/v2dIcLt.png
 
 ## Part 4
+![](https://i.imgur.com/doe2cum.png)
+To view on imgur: https://imgur.com/doe2cum
