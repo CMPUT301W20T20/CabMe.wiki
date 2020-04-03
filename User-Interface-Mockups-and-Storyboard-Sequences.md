@@ -13,5 +13,5 @@ You can access the interactive InVision [here](https://projects.invisionapp.com/
 
 ## Part 4
 You can access the interactive InVision [here](https://projects.invisionapp.com/prototype/CabMe-ck8k3i3ey003jc101judd8yf7/play)
-![](https://i.imgur.com/SD9Mdt7.jpg)
+![](https://i.imgur.com/ImN3jAR.jpg)
 
