@@ -26,5 +26,3 @@ Each member must complete an assessment form to describe his or her individual c
 5. [Akhilesh Patel](https://github.com/CMPUT301W20T20/CabMe/wiki/Part-3-ak2)
 
 6. [Shridhar Patel](https://github.com/CMPUT301W20T20/CabMe/wiki/Part-3-spatel1)
-
-### Part 4
