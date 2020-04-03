@@ -8,4 +8,4 @@ To view on imgur: https://i.imgur.com/v2dIcLt.png
 
 ## Part 4
 ![](https://i.imgur.com/doe2cum.png)
-To view on imgur: https://imgur.com/doe2cum
+To view on imgur: https://i.imgur.com/doe2cum.png
