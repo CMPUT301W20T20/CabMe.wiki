@@ -26,7 +26,7 @@
 ## Project Part 4 Deliverables
 * [Addressing Feedback](https://github.com/CMPUT301W20T20/CabMe/wiki/Addressing-Feedback-(Project-Part-4))
 * [Code Base of Prototype](https://github.com/CMPUT301W20T20/CabMe/tree/master/app/src/main)
-* [Code Documentation](LINK HERE)
+* [Code Documentation](https://github.com/CMPUT301W20T20/CabMe/tree/master/java%20doc)
 * [Test Cases](https://github.com/CMPUT301W20T20/CabMe/tree/master/app/src/androidTest/java/com/example/cabme)
 * [Object-Oriented Design](https://github.com/CMPUT301W20T20/CabMe/wiki/Object-Oriented-Analysis)
 * [Product Backlog](https://github.com/CMPUT301W20T20/CabMe/projects/1)
