@@ -24,12 +24,11 @@
 * [Individual Task and Peer Review Form](https://github.com/CMPUT301W20T20/CabMe/wiki/Assessment-Forms)
 
 ## Project Part 4 Deliverables
-* [Addressing Feedback](https://github.com/CMPUT301W20T20/CabMe/wiki/Addressing-Feedback-(From-Project-Part-3))
+* [Addressing Feedback](https://github.com/CMPUT301W20T20/CabMe/wiki/Addressing-Feedback-(Project-Part-4))
 * [Code Base of Prototype](https://github.com/CMPUT301W20T20/CabMe/tree/master/app/src/main)
-* [Code Documentation](https://github.com/CMPUT301W20T20/CabMe/wiki/Code-Documentation)
+* [Code Documentation](LINK HERE)
 * [Test Cases](https://github.com/CMPUT301W20T20/CabMe/tree/master/app/src/androidTest/java/com/example/cabme)
 * [Object-Oriented Design](https://github.com/CMPUT301W20T20/CabMe/wiki/Object-Oriented-Analysis)
 * [Product Backlog](https://github.com/CMPUT301W20T20/CabMe/projects/1)
 * [User Interface Mockups & Storyboard Sequences](https://github.com/CMPUT301W20T20/CabMe/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Spring Planning and Reviews](https://github.com/CMPUT301W20T20/CabMe/wiki/Spring-Planning-and-Reviews-(Part-4))
-* [Individual Task and Peer Review Form](https://github.com/CMPUT301W20T20/CabMe/wiki/Assessment-Forms)
