@@ -1,4 +1,4 @@
-For part 4, we had a 3-week sprints from March 14, 2020 to April 3, 2020 with following weekly meetings:
+For part 4, we had a 3-week sprint from March 14, 2020 to April 3, 2020 with following weekly meetings:
 
 - Tuesday: Weekly scrum/Retro meeting to discuss next steps and who is working on what and what's the progress and if there are any challenges that need help.
 - Thursday: Weekly Meetings for planning and tracking growth.
