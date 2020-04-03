@@ -7,7 +7,7 @@ For part 4, we had a 3-week sprints from March 14, 2020 to April 3, 2020 with fo
 
 To save on meeting time, most meetings essentially included all parts of scrum together, namely, planning, scrum and retrospective.
 
-** Week 1: March 14, 2020 to Mach 20, 2020**
+**Week 1: March 14, 2020 to Mach 20, 2020**
 Stories/Tasks Planned:
 - Work on database security rules for proper security with regards to only letting users who are signed up access and alter the database. 
 - Clean up and Restructure code
