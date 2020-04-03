@@ -13,5 +13,6 @@ https://stackoverflow.com/questions/10339353/parsing-json-directions-google-maps
 * https://github.com/divindvm/Android-DrawOnMap
 * https://github.com/Vysh01/android-maps-directions
 * https://jeffreysambells.com/2010/05/27/decoding-polylines-from-google-maps-direction-api-with-java
+* Answered by [Tarsem Singh](https://stackoverflow.com/users/2398886/tarsem-singh): https://stackoverflow.com/questions/17425499/how-to-draw-interactive-polyline-on-route-google-maps-v2-android
 
 
